@@ -1,0 +1,14 @@
+{
+  "name": "lead-automation",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "eval": "node eval.mjs",
+    "test": "node --test",
+    "start": "node server.mjs"
+  }
+}
