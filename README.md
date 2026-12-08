@@ -2,6 +2,8 @@
 
 This project captures simulated Instagram DMs and website enquiries, qualifies them, saves the CRM record in SQLite, scores the opportunity, and routes it to a simulated follow-up or a sales review queue.
 
+[Watch the 3:30 captioned webhook walkthrough](https://github.com/kanangoenka/prewise-lead-automation/releases/tag/assignment-demo).
+
 ## Run locally
 
 Use Node.js 22.13 or later with bundled SQLite. No package installation is required.
