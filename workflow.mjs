@@ -195,7 +195,7 @@ export class Workflow {
     const qualification = flags.risky || flags.optOut
       ? { data: localQualification(''), model: 'guardrail', version: this.version, attempts: 0, inputTokens: 0, outputTokens: 0 }
       : await this.qualify(input.message);
-    const decision = score(qualification.data, input.contact, flags.risky || qualification.failed);
+    const decision = score(qualification.data, input.contact, flags.risky || qualification.failed || qualification.data.sensitive);
     let result;
     try {
       result = await retry(() => this.persist(input, qualification, decision, flags));

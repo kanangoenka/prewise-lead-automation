@@ -43,3 +43,17 @@ test('a clarification reply can qualify an existing Warm lead as Hot', async () 
   assert.equal(reply.action, 'booking_request');
   flow.db.close();
 });
+
+test('a sensitive qualification suppresses delivery even with Hot buying signals', async () => {
+  const flow = new Workflow({ qualify: async () => ({
+    data: { fit: 'yes', need: 'website', budgetUsd: 4000, days: 14, decisionMaker: true,
+      company: null, location: null, sensitive: true },
+    model: 'test-model', version: 'v2', attempts: 1
+  }) });
+  const result = await flow.ingest(sample.source, sample.payload);
+  assert.equal(result.decision.label, 'Hot');
+  assert.equal(result.decision.confidence, 0.25);
+  assert.equal(result.status, 'Handed Over');
+  assert.equal(flow.db.prepare('SELECT COUNT(*) AS count FROM outbox').get().count, 0);
+  flow.db.close();
+});
