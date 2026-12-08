@@ -65,7 +65,10 @@ const output = [
       .map(row => '- ' + row.name + ' expected ' + row.expected + '/' + row.route + ' and received ' + row.predicted + '/' + row.actualRoute + (row.mismatched.length ? '. Field mismatches include ' + row.mismatched.join(', ') + '.' : '.'))
   ]),
   '', '## Interpretation', '',
-  'The v1 offline simulator misses the misspelled website in noisy-1. The v2 simulator normalizes that spelling and the v2 prompt explicitly covers noisy and mixed-language requests. Use v2 as the default. The fixture informed this change, so these results need a separate holdout before estimating live recall. High-confidence Hot requires service fit, qualifying budget and urgency. Uncertain records reach a human so they can recover leads beyond the automated threshold.', ''
+  runs[0].model === 'offline-simulator'
+    ? 'The v1 offline simulator misses the misspelled website in noisy-1. The v2 simulator normalizes that spelling and the v2 prompt explicitly covers noisy and mixed-language requests. Use v2 as the default for the demo. The fixture informed this change, so use a separate holdout to estimate live recall.'
+    : 'Both prompts used the same hosted model. Compare Hot recall first, then check routing errors and the review workload. These synthetic cases are regression fixtures, so use a separate holdout before choosing a production prompt.',
+  '', 'High-confidence Hot requires service fit, qualifying budget and urgency. Uncertain records reach a human so they can recover leads beyond the automated threshold.', ''
 ].join('\n');
 await writeFile('evaluation.json', JSON.stringify(runs, null, 2) + '\n');
 await writeFile('EVALUATION.md', output);

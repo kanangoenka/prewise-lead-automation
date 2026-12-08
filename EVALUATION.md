@@ -4,8 +4,8 @@
 
 | Variant | Model | Accuracy | Hot recall | Extraction | Routing | Duplicate handling | Mean ms | USD/event |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| v1 | offline-simulator | 96.8% | 90.0% | 98.3% | 96.8% | 100.0% | 1.49 | 0 |
-| v2 | offline-simulator | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 1.02 | 0 |
+| v1 | offline-simulator | 96.8% | 90.0% | 98.3% | 96.8% | 100.0% | 0.90 | 0 |
+| v2 | offline-simulator | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 0.91 | 0 |
 
 ## v1
 
@@ -28,4 +28,6 @@
 
 ## Interpretation
 
-The v1 offline simulator misses the misspelled website in noisy-1. The v2 simulator normalizes that spelling and the v2 prompt explicitly covers noisy and mixed-language requests. Use v2 as the default. The fixture informed this change, so these results need a separate holdout before estimating live recall. High-confidence Hot requires service fit, qualifying budget and urgency. Uncertain records reach a human so they can recover leads beyond the automated threshold.
+The v1 offline simulator misses the misspelled website in noisy-1. The v2 simulator normalizes that spelling and the v2 prompt explicitly covers noisy and mixed-language requests. Use v2 as the default for the demo. The fixture informed this change, so use a separate holdout to estimate live recall.
+
+High-confidence Hot requires service fit, qualifying budget and urgency. Uncertain records reach a human so they can recover leads beyond the automated threshold.
