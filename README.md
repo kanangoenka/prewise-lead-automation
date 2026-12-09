@@ -1,8 +1,15 @@
-# Lead automation
+# Prewise AI Engineer assignment — Lead automation
+
+## Submission deliverables
+
+| Deliverable | Where to find it |
+| --- | --- |
+| **Source code** | [Webhook server](server.mjs), [lead workflow](workflow.mjs), and [LLM qualification](qualification.mjs). Setup and architecture are below. |
+| **Demo video · 3:30** | [Download the captioned walkthrough](../../releases/download/assignment-demo/prewise-lead-automation-demo.webm). It covers Hot, Warm, Cold, an adversarial lead, and webhook replay. [GitHub release](../../releases/tag/assignment-demo). |
+| **Evaluation report** | [Live Groq prompt comparison](EVALUATION.md), [machine-readable results](evaluation.json), and [synthetic evaluation fixtures](fixtures.mjs). |
+| **Supporting documents** | [Prompt pack](prompts/README.md), [scoring rubric](SCORING.md), [mini PRD](PRD.md), and [reflection](REFLECTION.md). |
 
 This project captures simulated Instagram DMs and website enquiries, qualifies them, saves the CRM record in SQLite, scores the opportunity, and routes it to a simulated follow-up or a sales review queue.
-
-[Watch the 3:30 captioned webhook walkthrough](https://github.com/kanangoenka/prewise-lead-automation/releases/tag/assignment-demo).
 
 ## Run locally
 
