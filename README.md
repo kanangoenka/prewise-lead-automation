@@ -5,6 +5,7 @@
 | Deliverable | Where to find it |
 | --- | --- |
 | **Source code** | [Webhook server](server.mjs), [lead workflow](workflow.mjs), and [LLM qualification](qualification.mjs). Setup and architecture are below. |
+| **Live deployment** | [Render webhook API](https://prewise-lead-automation-e2dh.onrender.com/). The root URL returns JSON with the sample and webhook paths. |
 | **Demo video · 3:30** | [Download the captioned walkthrough](../../releases/download/assignment-demo/prewise-lead-automation-demo.webm). It covers Hot, Warm, Cold, an adversarial lead, and webhook replay. [GitHub release](../../releases/tag/assignment-demo). |
 | **Evaluation report** | [Live Groq prompt comparison](EVALUATION.md), [machine-readable results](evaluation.json), and [synthetic evaluation fixtures](fixtures.mjs). |
 | **Supporting documents** | [Prompt pack](prompts/README.md), [scoring rubric](SCORING.md), [mini PRD](PRD.md), and [reflection](REFLECTION.md). |
@@ -36,6 +37,17 @@ Invoke-RestMethod -Method Post -Uri "http://127.0.0.1:3000/webhooks/$($lead.sour
 | Website | `submission_id`, `message`, optional `email` |
 
 Set `LEAD_DB` to override `leads.sqlite`. Send a second event with a new event ID and the same identity to simulate a clarification reply. Inspect history, sales review and failed tasks in SQLite via `activity`, `leads` and `errors`.
+
+## Try the live deployment
+
+This is a backend API. Opening its root URL in a browser displays a JSON status response. Run the following PowerShell commands to send a synthetic Instagram lead and see its score and route.
+
+```powershell
+$base = 'https://prewise-lead-automation-e2dh.onrender.com'
+$samples = Invoke-RestMethod "$base/samples"
+$lead = $samples.'warm-1'
+Invoke-RestMethod -Method Post -Uri "$base/webhooks/$($lead.source)" -ContentType application/json -Body ($lead.payload | ConvertTo-Json -Depth 8)
+```
 
 ## Deploy the demo on Render
 
