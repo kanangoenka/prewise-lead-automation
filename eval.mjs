@@ -37,7 +37,7 @@ for (const version of ['v1', 'v2']) {
   const outputTokens = rows.reduce((sum, row) => sum + row.outputTokens, 0);
   const offline = rows[0].model === 'offline-simulator';
   const { INPUT_USD_PER_MILLION: inputPrice, OUTPUT_USD_PER_MILLION: outputPrice } = process.env;
-  const costPerLeadUsd = offline ? 0 : inputPrice && outputPrice ? (inputTokens * Number(inputPrice) + outputTokens * Number(outputPrice)) / 1e6 / total : null;
+  const costPerLeadUsd = offline || process.env.OLLAMA_MODEL ? 0 : inputPrice && outputPrice ? (inputTokens * Number(inputPrice) + outputTokens * Number(outputPrice)) / 1e6 / total : null;
   runs.push({ version, model: rows[0].model, total, confusion, inputTokens, outputTokens, costPerLeadUsd,
     accuracy: ratio(rows.filter(row => row.predicted === row.expected).length, total),
     extraction: ratio(correctFields, totalFields),
@@ -67,7 +67,7 @@ const output = [
   '', '## Interpretation', '',
   runs[0].model === 'offline-simulator'
     ? 'The v1 offline simulator misses the misspelled website in noisy-1. The v2 simulator normalizes that spelling and the v2 prompt explicitly covers noisy and mixed-language requests. Use v2 as the default for the demo. The fixture informed this change, so use a separate holdout to estimate live recall.'
-    : 'Both prompts used the same hosted model. Compare Hot recall first, then check routing errors and the review workload. These synthetic cases are regression fixtures, so use a separate holdout before choosing a production prompt.',
+    : 'Both prompts targeted the same model. Compare Hot recall first, then check routing errors and the review workload. Confirm nonzero token usage before interpreting results. Use a separate holdout before choosing a production prompt.',
   '', 'High-confidence Hot requires service fit, qualifying budget and urgency. Uncertain records reach a human so they can recover leads beyond the automated threshold.', ''
 ].join('\n');
 await writeFile('evaluation.json', JSON.stringify(runs, null, 2) + '\n');

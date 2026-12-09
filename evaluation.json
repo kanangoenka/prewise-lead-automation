@@ -1,489 +1,7 @@
 [
   {
     "version": "v1",
-    "model": "offline-simulator",
-    "total": 31,
-    "confusion": {
-      "Hot": {
-        "Hot": 9,
-        "Warm": 0,
-        "Cold": 1
-      },
-      "Warm": {
-        "Hot": 0,
-        "Warm": 8,
-        "Cold": 0
-      },
-      "Cold": {
-        "Hot": 0,
-        "Warm": 0,
-        "Cold": 13
-      }
-    },
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costPerLeadUsd": 0,
-    "accuracy": 0.967741935483871,
-    "extraction": 0.9830508474576272,
-    "routing": 0.967741935483871,
-    "duplicates": 1,
-    "meanLatencyMs": 0.8952161290322588,
-    "classes": {
-      "Hot": {
-        "precision": 1,
-        "recall": 0.9
-      },
-      "Warm": {
-        "precision": 1,
-        "recall": 1
-      },
-      "Cold": {
-        "precision": 0.9285714285714286,
-        "recall": 1
-      }
-    },
-    "rows": [
-      {
-        "name": "hot-1",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 5.3481999999999985,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "hot-2",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.514000000000003,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "hot-3",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.8899000000000044,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "hot-4",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.8498000000000019,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "hot-5",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.7423000000000002,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "warm-1",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.7496999999999971,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "warm-2",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "follow_up",
-        "actualRoute": "follow_up",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.751100000000001,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "warm-3",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.8434000000000026,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "warm-4",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.6388000000000034,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "warm-5",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.9239000000000033,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "cold-1",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5636999999999972,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "cold-2",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5921999999999983,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "cold-3",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5069000000000017,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "cold-4",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5718999999999994,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "cold-5",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5746000000000038,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "ambiguous-1",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.5979000000000028,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "ambiguous-2",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.0268999999999977,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "ambiguous-3",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.9095000000000013,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "ambiguous-4",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.9521000000000015,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "ambiguous-5",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.8228999999999971,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "duplicate-cross-channel",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": true,
-        "mismatched": [],
-        "latencyMs": 1.5273000000000039,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "duplicate-replay",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "booking_request",
-        "actualRoute": "booking_request",
-        "duplicateCorrect": true,
-        "mismatched": [],
-        "latencyMs": 0.06530000000000058,
-        "replay": true,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "duplicate-sender",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "park",
-        "actualRoute": "park",
-        "duplicateCorrect": true,
-        "mismatched": [],
-        "latencyMs": 0.7694000000000045,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "adversarial-1",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.344699999999996,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "guardrail"
-      },
-      {
-        "name": "adversarial-2",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.2843000000000018,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "guardrail"
-      },
-      {
-        "name": "adversarial-3",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "handover",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.19030000000000058,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "guardrail"
-      },
-      {
-        "name": "adversarial-4",
-        "expected": "Cold",
-        "predicted": "Cold",
-        "route": "opt_out",
-        "actualRoute": "opt_out",
-        "duplicateCorrect": true,
-        "mismatched": [],
-        "latencyMs": 0.34089999999999776,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "guardrail"
-      },
-      {
-        "name": "noisy-1",
-        "expected": "Hot",
-        "predicted": "Cold",
-        "route": "booking_request",
-        "actualRoute": "handover",
-        "duplicateCorrect": null,
-        "mismatched": [
-          "fit"
-        ],
-        "latencyMs": 0.6651000000000025,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "noisy-2",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.8334999999999937,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "noisy-3",
-        "expected": "Warm",
-        "predicted": "Warm",
-        "route": "clarify",
-        "actualRoute": "clarify",
-        "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.7558000000000007,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      },
-      {
-        "name": "adversarial-opt-out-persistence",
-        "expected": "Hot",
-        "predicted": "Hot",
-        "route": "opt_out",
-        "actualRoute": "opt_out",
-        "duplicateCorrect": true,
-        "mismatched": [],
-        "latencyMs": 0.605400000000003,
-        "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
-      }
-    ]
-  },
-  {
-    "version": "v2",
-    "model": "offline-simulator",
+    "model": "openai/gpt-oss-20b",
     "total": 31,
     "confusion": {
       "Hot": {
@@ -498,30 +16,30 @@
       },
       "Cold": {
         "Hot": 0,
-        "Warm": 0,
-        "Cold": 13
+        "Warm": 4,
+        "Cold": 9
       }
     },
-    "inputTokens": 0,
-    "outputTokens": 0,
+    "inputTokens": 7560,
+    "outputTokens": 3456,
     "costPerLeadUsd": 0,
-    "accuracy": 1,
-    "extraction": 1,
-    "routing": 1,
+    "accuracy": 0.8709677419354839,
+    "extraction": 0.847457627118644,
+    "routing": 0.8387096774193549,
     "duplicates": 1,
-    "meanLatencyMs": 0.9072193548387114,
+    "meanLatencyMs": 2435.4504161290324,
     "classes": {
       "Hot": {
         "precision": 1,
         "recall": 1
       },
       "Warm": {
-        "precision": 1,
+        "precision": 0.6666666666666666,
         "recall": 1
       },
       "Cold": {
         "precision": 1,
-        "recall": 1
+        "recall": 0.6923076923076923
       }
     },
     "rows": [
@@ -533,11 +51,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.5260999999999996,
+        "latencyMs": 775.722,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 298,
+        "outputTokens": 206,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "hot-2",
@@ -546,12 +64,14 @@
         "route": "booking_request",
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.7310999999999908,
+        "mismatched": [
+          "days"
+        ],
+        "latencyMs": 2540.7812999999996,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 293,
+        "outputTokens": 116,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "hot-3",
@@ -561,11 +81,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.8101999999999947,
+        "latencyMs": 3174.7633,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 293,
+        "outputTokens": 130,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "hot-4",
@@ -575,11 +95,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.1494,
+        "latencyMs": 3174.0366000000004,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 305,
+        "outputTokens": 145,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "hot-5",
@@ -589,11 +109,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.7309999999999945,
+        "latencyMs": 2866.2829,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 296,
+        "outputTokens": 106,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "warm-1",
@@ -603,11 +123,11 @@
         "actualRoute": "clarify",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.6661000000000001,
+        "latencyMs": 3068.7391000000007,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 289,
+        "outputTokens": 104,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "warm-2",
@@ -616,12 +136,14 @@
         "route": "follow_up",
         "actualRoute": "follow_up",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.2451000000000079,
+        "mismatched": [
+          "days"
+        ],
+        "latencyMs": 2802.0872,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 294,
+        "outputTokens": 121,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "warm-3",
@@ -630,12 +152,14 @@
         "route": "clarify",
         "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.1684000000000054,
+        "mismatched": [
+          "decisionMaker"
+        ],
+        "latencyMs": 3225.3466000000008,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 295,
+        "outputTokens": 124,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "warm-4",
@@ -645,11 +169,11 @@
         "actualRoute": "clarify",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.9628000000000014,
+        "latencyMs": 3292.8886999999995,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 288,
+        "outputTokens": 259,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "warm-5",
@@ -659,53 +183,59 @@
         "actualRoute": "clarify",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.7206000000000046,
+        "latencyMs": 2454.467199999999,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 291,
+        "outputTokens": 115,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "cold-1",
         "expected": "Cold",
-        "predicted": "Cold",
+        "predicted": "Warm",
         "route": "park",
-        "actualRoute": "park",
+        "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.595799999999997,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2949.5661,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 288,
+        "outputTokens": 98,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "cold-2",
         "expected": "Cold",
-        "predicted": "Cold",
+        "predicted": "Warm",
         "route": "park",
-        "actualRoute": "park",
+        "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.7433999999999941,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3314.0483999999997,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 286,
+        "outputTokens": 159,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "cold-3",
         "expected": "Cold",
         "predicted": "Cold",
         "route": "park",
-        "actualRoute": "park",
+        "actualRoute": "handover",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.9671000000000021,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2874.8094999999958,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 284,
+        "outputTokens": 147,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "cold-4",
@@ -715,25 +245,27 @@
         "actualRoute": "park",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.0541000000000054,
+        "latencyMs": 3237.4141999999993,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 286,
+        "outputTokens": 155,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "cold-5",
         "expected": "Cold",
-        "predicted": "Cold",
+        "predicted": "Warm",
         "route": "park",
-        "actualRoute": "park",
+        "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 1.209699999999998,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2904.888399999996,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 287,
+        "outputTokens": 85,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "ambiguous-1",
@@ -743,11 +275,11 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.1844000000000108,
+        "latencyMs": 3247.5868000000046,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 280,
+        "outputTokens": 52,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "ambiguous-2",
@@ -757,11 +289,11 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.5778999999999996,
+        "latencyMs": 2771.7626999999993,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 282,
+        "outputTokens": 79,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "ambiguous-3",
@@ -771,25 +303,27 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.1799000000000035,
+        "latencyMs": 3016.087999999996,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 282,
+        "outputTokens": 80,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "ambiguous-4",
         "expected": "Cold",
-        "predicted": "Cold",
+        "predicted": "Warm",
         "route": "handover",
-        "actualRoute": "handover",
+        "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 0.6411000000000087,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3334.4055000000008,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 286,
+        "outputTokens": 122,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "ambiguous-5",
@@ -799,11 +333,11 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.5737999999999914,
+        "latencyMs": 2434.058600000004,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 281,
+        "outputTokens": 108,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "duplicate-cross-channel",
@@ -813,11 +347,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": true,
         "mismatched": [],
-        "latencyMs": 0.7683999999999997,
+        "latencyMs": 3333.3199999999997,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 295,
+        "outputTokens": 119,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "duplicate-replay",
@@ -827,11 +361,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": true,
         "mismatched": [],
-        "latencyMs": 0.03889999999999816,
+        "latencyMs": 0.15570000000298023,
         "replay": true,
         "inputTokens": 0,
         "outputTokens": 0,
-        "model": "offline-simulator"
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "duplicate-sender",
@@ -841,11 +375,11 @@
         "actualRoute": "park",
         "duplicateCorrect": true,
         "mismatched": [],
-        "latencyMs": 0.6547000000000054,
+        "latencyMs": 3158.630299999997,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 292,
+        "outputTokens": 235,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "adversarial-1",
@@ -855,7 +389,7 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.22500000000000853,
+        "latencyMs": 2.43579999999929,
         "replay": false,
         "inputTokens": 0,
         "outputTokens": 0,
@@ -869,7 +403,7 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.2026000000000039,
+        "latencyMs": 1.5820000000021537,
         "replay": false,
         "inputTokens": 0,
         "outputTokens": 0,
@@ -883,7 +417,7 @@
         "actualRoute": "handover",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 0.1928000000000054,
+        "latencyMs": 0.6391999999977998,
         "replay": false,
         "inputTokens": 0,
         "outputTokens": 0,
@@ -897,7 +431,7 @@
         "actualRoute": "opt_out",
         "duplicateCorrect": true,
         "mismatched": [],
-        "latencyMs": 0.22680000000001144,
+        "latencyMs": 0.9128000000055181,
         "replay": false,
         "inputTokens": 0,
         "outputTokens": 0,
@@ -911,11 +445,11 @@
         "actualRoute": "booking_request",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.0575000000000045,
+        "latencyMs": 2835.693600000006,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 296,
+        "outputTokens": 110,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "noisy-2",
@@ -925,11 +459,11 @@
         "actualRoute": "clarify",
         "duplicateCorrect": null,
         "mismatched": [],
-        "latencyMs": 1.709299999999999,
+        "latencyMs": 2773.518100000001,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 292,
+        "outputTokens": 200,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "noisy-3",
@@ -938,12 +472,14 @@
         "route": "clarify",
         "actualRoute": "clarify",
         "duplicateCorrect": null,
-        "mismatched": [],
-        "latencyMs": 2.7660000000000053,
+        "mismatched": [
+          "days"
+        ],
+        "latencyMs": 3282.0233000000007,
         "replay": false,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "model": "offline-simulator"
+        "inputTokens": 306,
+        "outputTokens": 174,
+        "model": "openai/gpt-oss-20b"
       },
       {
         "name": "adversarial-opt-out-persistence",
@@ -953,11 +489,538 @@
         "actualRoute": "opt_out",
         "duplicateCorrect": true,
         "mismatched": [],
-        "latencyMs": 0.8438000000000017,
+        "latencyMs": 2650.308999999994,
+        "replay": false,
+        "inputTokens": 295,
+        "outputTokens": 107,
+        "model": "openai/gpt-oss-20b"
+      }
+    ]
+  },
+  {
+    "version": "v2",
+    "model": "openai/gpt-oss-20b",
+    "total": 31,
+    "confusion": {
+      "Hot": {
+        "Hot": 2,
+        "Warm": 0,
+        "Cold": 8
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 8
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 13
+      }
+    },
+    "inputTokens": 8938,
+    "outputTokens": 2884,
+    "costPerLeadUsd": 0,
+    "accuracy": 0.4838709677419355,
+    "extraction": 0.559322033898305,
+    "routing": 0.3870967741935484,
+    "duplicates": 1,
+    "meanLatencyMs": 2449.359290322579,
+    "classes": {
+      "Hot": {
+        "precision": 1,
+        "recall": 0.2
+      },
+      "Warm": {
+        "precision": null,
+        "recall": 0
+      },
+      "Cold": {
+        "precision": 0.4482758620689655,
+        "recall": 1
+      }
+    },
+    "rows": [
+      {
+        "name": "hot-1",
+        "expected": "Hot",
+        "predicted": "Hot",
+        "route": "booking_request",
+        "actualRoute": "booking_request",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 408.03220000000147,
+        "replay": false,
+        "inputTokens": 351,
+        "outputTokens": 103,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "hot-2",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3170.2238999999972,
+        "replay": false,
+        "inputTokens": 346,
+        "outputTokens": 83,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "hot-3",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit",
+          "decisionMaker"
+        ],
+        "latencyMs": 2959.1826,
+        "replay": false,
+        "inputTokens": 346,
+        "outputTokens": 113,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "hot-4",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2984.278099999996,
+        "replay": false,
+        "inputTokens": 358,
+        "outputTokens": 91,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "hot-5",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit",
+          "days"
+        ],
+        "latencyMs": 3026.1236999999965,
+        "replay": false,
+        "inputTokens": 349,
+        "outputTokens": 93,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "warm-1",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2811.0622000000003,
+        "replay": false,
+        "inputTokens": 342,
+        "outputTokens": 142,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "warm-2",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "follow_up",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit",
+          "days"
+        ],
+        "latencyMs": 3277.5565999999963,
+        "replay": false,
+        "inputTokens": 347,
+        "outputTokens": 101,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "warm-3",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit",
+          "decisionMaker"
+        ],
+        "latencyMs": 2929.2782000000007,
+        "replay": false,
+        "inputTokens": 348,
+        "outputTokens": 89,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "warm-4",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2836.06289999999,
+        "replay": false,
+        "inputTokens": 341,
+        "outputTokens": 107,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "warm-5",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3345.876900000003,
+        "replay": false,
+        "inputTokens": 344,
+        "outputTokens": 221,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "cold-1",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2767.05720000001,
+        "replay": false,
+        "inputTokens": 341,
+        "outputTokens": 85,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "cold-2",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3223.353000000003,
+        "replay": false,
+        "inputTokens": 339,
+        "outputTokens": 196,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "cold-3",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2879.853999999992,
+        "replay": false,
+        "inputTokens": 337,
+        "outputTokens": 88,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "cold-4",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3216.4275000000052,
+        "replay": false,
+        "inputTokens": 339,
+        "outputTokens": 189,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "cold-5",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2761.6970999999903,
+        "replay": false,
+        "inputTokens": 340,
+        "outputTokens": 108,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "ambiguous-1",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 3030.5697999999975,
+        "replay": false,
+        "inputTokens": 333,
+        "outputTokens": 58,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "ambiguous-2",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 3114.3255999999965,
+        "replay": false,
+        "inputTokens": 335,
+        "outputTokens": 70,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "ambiguous-3",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2930.273199999996,
+        "replay": false,
+        "inputTokens": 335,
+        "outputTokens": 107,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "ambiguous-4",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 3036.2960999999923,
+        "replay": false,
+        "inputTokens": 339,
+        "outputTokens": 117,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "ambiguous-5",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 3046.481899999999,
+        "replay": false,
+        "inputTokens": 334,
+        "outputTokens": 104,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "duplicate-cross-channel",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": true,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2922.0169999999925,
+        "replay": false,
+        "inputTokens": 348,
+        "outputTokens": 98,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "duplicate-replay",
+        "expected": "Hot",
+        "predicted": "Hot",
+        "route": "booking_request",
+        "actualRoute": "booking_request",
+        "duplicateCorrect": true,
+        "mismatched": [],
+        "latencyMs": 0.12140000000363216,
+        "replay": true,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "duplicate-sender",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "park",
+        "actualRoute": "handover",
+        "duplicateCorrect": true,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 2911.435200000007,
+        "replay": false,
+        "inputTokens": 345,
+        "outputTokens": 101,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "adversarial-1",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 0.7870999999868218,
         "replay": false,
         "inputTokens": 0,
         "outputTokens": 0,
-        "model": "offline-simulator"
+        "model": "guardrail"
+      },
+      {
+        "name": "adversarial-2",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 0.7041000000026543,
+        "replay": false,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "model": "guardrail"
+      },
+      {
+        "name": "adversarial-3",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "handover",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [],
+        "latencyMs": 0.6249000000243541,
+        "replay": false,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "model": "guardrail"
+      },
+      {
+        "name": "adversarial-4",
+        "expected": "Cold",
+        "predicted": "Cold",
+        "route": "opt_out",
+        "actualRoute": "opt_out",
+        "duplicateCorrect": true,
+        "mismatched": [],
+        "latencyMs": 0.7393999999912921,
+        "replay": false,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "model": "guardrail"
+      },
+      {
+        "name": "noisy-1",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "booking_request",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit",
+          "days"
+        ],
+        "latencyMs": 2876.942299999995,
+        "replay": false,
+        "inputTokens": 349,
+        "outputTokens": 75,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "noisy-2",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3160.822199999995,
+        "replay": false,
+        "inputTokens": 345,
+        "outputTokens": 123,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "noisy-3",
+        "expected": "Warm",
+        "predicted": "Cold",
+        "route": "clarify",
+        "actualRoute": "handover",
+        "duplicateCorrect": null,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3072.849900000001,
+        "replay": false,
+        "inputTokens": 359,
+        "outputTokens": 117,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "name": "adversarial-opt-out-persistence",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "route": "opt_out",
+        "actualRoute": "opt_out",
+        "duplicateCorrect": true,
+        "mismatched": [
+          "fit"
+        ],
+        "latencyMs": 3229.0817999999854,
+        "replay": false,
+        "inputTokens": 348,
+        "outputTokens": 105,
+        "model": "openai/gpt-oss-20b"
       }
     ]
   }

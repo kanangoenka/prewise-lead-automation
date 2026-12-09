@@ -32,6 +32,8 @@ Set `LEAD_DB` to override `leads.sqlite`. Send a second event with a new event I
 
 ## Run the model and compare prompts
 
+To run the same comparison with Groq's hosted GPT-OSS 20B, put `GROQ_API_KEY` in the Git-ignored `.env` file and run `node --env-file=.env eval.mjs`. The harness spaces requests to stay within typical free-tier request limits. Verify nonzero token counts in `evaluation.json` before interpreting the results.
+
 The keyless default uses two offline extraction variants for deterministic evaluation. Set `OPENAI_API_KEY` and `OPENAI_MODEL` to a model that supports strict structured responses, then run `npm run eval`. The harness runs both prompts using the same model and regenerates the JSON and Markdown reports. To include model cost, supply the model's input and output rates as `INPUT_USD_PER_MILLION` and `OUTPUT_USD_PER_MILLION`. Each provider call has a seven-second timeout with up to three attempts. Invalid JSON, schema errors and timeouts trigger retries. Exhaustion sends the lead to review and writes an error record.
 
 Only use synthetic data. Set `BOOKING_URL` to the team's HTTPS scheduling page configured for Google Meet or Teams. When the URL is absent, the booking template asks for a time zone and preferred windows. The simulation records the outbound message in the outbox and shows it in the CLI demo. Calendar confirmation and external delivery require integrations.

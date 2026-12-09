@@ -68,9 +68,14 @@ export async function retry(operation, attempts = 3) {
 
 export function provider(version = 'v2') {
   if (!['v1', 'v2'].includes(version)) throw Error('Unknown prompt version');
-  const model = process.env.OPENAI_MODEL;
-  const key = process.env.OPENAI_API_KEY;
-  if (Boolean(model) !== Boolean(key)) throw Error('Set both OPENAI_MODEL and OPENAI_API_KEY');
+  const localModel = process.env.OLLAMA_MODEL;
+  const groqKey = process.env.GROQ_API_KEY;
+  const model = localModel || (groqKey ? 'openai/gpt-oss-20b' : process.env.OPENAI_MODEL);
+  const key = localModel ? 'ollama' : groqKey || process.env.OPENAI_API_KEY;
+  if (Boolean(model) !== Boolean(key)) throw Error('Set OLLAMA_MODEL, GROQ_API_KEY, or both OPENAI_MODEL and OPENAI_API_KEY');
+  const endpoint = localModel ? 'http://127.0.0.1:11434/v1/chat/completions'
+    : groqKey ? 'https://api.groq.com/openai/v1/chat/completions' : 'https://api.openai.com/v1/chat/completions';
+  let lastRequest = 0;
   return async message => {
     let inputTokens = 0;
     let outputTokens = 0;
@@ -81,12 +86,18 @@ export function provider(version = 'v2') {
       const data = await retry(async attempt => {
         attempts++;
         if (!model) return validate(localQualification(message, version));
-        const response = await fetch('https://api.openai.com/v1/chat/completions', {
+        if (groqKey && !localModel) {
+          const wait = 3000 - (Date.now() - lastRequest);
+          if (wait > 0) await new Promise(resolve => setTimeout(resolve, wait));
+          lastRequest = Date.now();
+        }
+        const response = await fetch(endpoint, {
           method: 'POST',
           headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
-          signal: AbortSignal.timeout(7000),
+          signal: AbortSignal.timeout(localModel ? 90000 : 7000),
           body: JSON.stringify({
             model,
+            ...(groqKey && !localModel ? { reasoning_effort: 'low' } : {}),
             messages: [
               { role: 'system', content: prompt + (attempt ? '\nRepair the previous failure. Emit one complete schema-valid object.' : '') },
               { role: 'user', content: JSON.stringify({ lead_message: message }) }
@@ -94,6 +105,11 @@ export function provider(version = 'v2') {
             response_format: { type: 'json_schema', json_schema: { name: 'qualification', strict: true, schema } }
           })
         });
+        if (response.status === 429 && groqKey && !localModel && attempt < 2) {
+          const retryAfter = Number(response.headers.get('retry-after')) || 10;
+          await response.body?.cancel();
+          await new Promise(resolve => setTimeout(resolve, Math.min(60000, (retryAfter + 1) * 1000)));
+        }
         if (!response.ok) throw Error('Provider error');
         const result = await response.json();
         inputTokens += result.usage?.prompt_tokens ?? 0;
