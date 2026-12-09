@@ -30,6 +30,12 @@ Invoke-RestMethod -Method Post -Uri "http://127.0.0.1:3000/webhooks/$($lead.sour
 
 Set `LEAD_DB` to override `leads.sqlite`. Send a second event with a new event ID and the same identity to simulate a clarification reply. Inspect history, sales review and failed tasks in SQLite via `activity`, `leads` and `errors`.
 
+## Deploy the demo on Render
+
+Connect this repository in Render as a Blueprint and deploy the free service defined in `render.yaml`. Open the generated HTTPS URL to confirm the service is up and use `/samples` for synthetic webhook payloads.
+
+The public demo defaults to offline extraction and uses simulated delivery. Free Render storage is ephemeral, so SQLite records can reset when the service restarts or spins down.
+
 ## Run the model and compare prompts
 
 To run the same comparison with Groq's hosted GPT-OSS 20B, put `GROQ_API_KEY` in the Git-ignored `.env` file and run `node --env-file=.env eval.mjs`. The harness spaces requests to stay within typical free-tier request limits. Verify nonzero token counts in `evaluation.json` before interpreting the results.

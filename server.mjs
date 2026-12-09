@@ -11,6 +11,14 @@ function send(res, status, body) {
 }
 
 createServer(async (req, res) => {
+  if (req.method === 'GET' && req.url === '/') {
+    return send(res, 200, {
+      service: 'Prewise lead automation',
+      mode: 'Synthetic leads only',
+      samples: '/samples',
+      webhooks: ['POST /webhooks/website', 'POST /webhooks/instagram']
+    });
+  }
   if (req.method === 'GET' && req.url === '/samples') {
     return send(res, 200, Object.fromEntries(cases.slice(0, 25).map(([name, input]) => [name, input])));
   }
@@ -41,4 +49,4 @@ createServer(async (req, res) => {
   } catch {
     return send(res, 400, { error: 'Invalid JSON or lead fields' });
   }
-}).listen(Number(process.env.PORT || 3000), '127.0.0.1', () => console.log('Listening on localhost'));
+}).listen(Number(process.env.PORT || 3000), process.env.LEAD_HOST || '127.0.0.1');
